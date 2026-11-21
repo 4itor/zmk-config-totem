@@ -21,8 +21,8 @@ manifest:
     #- name: tokyo2006
     #  url-base: https://github.com/tokyo2006
     # dongle oled
-    #- name: mctechnology17
-    #  url-base: https://github.com/mctechnology17
+    - name: mctechnology17
+      url-base: https://github.com/mctechnology17
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -55,5 +55,8 @@ manifest:
     #- name: zmk-oled-adapter
     #  remote: mctechnology17
     #  revision: main
+    - name: zmk-switch-layer
+      remote: mctechnology17
+      revision: main
   self:
     path: config
