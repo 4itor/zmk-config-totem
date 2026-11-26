@@ -83,7 +83,7 @@
             bindings = <&mo 11>, <&kp LC(LA(F1))>;
         };
 
-        sw_default: switch_default_layer_mode {
+        sw_def_layer: switch_default_layer_mode {
             compatible = "zmk-switch-layer,behavior-switch-default-layer-mode";
             #binding-cells = <1>; /* 0: source, 1: target, 2: toggle */
             source-layer = <0>;
@@ -273,14 +273,14 @@
         };
 
         combo_win_switch {
-            bindings = <&to 0>;
+            bindings = <&sw_def_layer 0>;
             key-positions = <21 0>;
             timeout-ms = <30>;
             layers = <0 1>;
         };
 
         combo_mac_switch {
-            bindings = <&to 1>;
+            bindings = <&sw_def_layer 1>;
             key-positions = <30 9>;
             timeout-ms = <30>;
             layers = <0 1>;
