@@ -86,8 +86,8 @@
         /omit-if-no-ref/ sw_default: switch_default_layer_mode {
             compatible = "zmk-switch-layer,behavior-switch-default-layer-mode";
             #binding-cells = <1>; /* 0: source, 1: target, 2: toggle */
-            source-layer = <Windows>;
-            target-layer = <MacOS>;
+            source-layer = <0>;
+            target-layer = <1>;
         };
     };
 
